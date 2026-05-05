@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Guides:wght@400..700&display=swap');
+/* (a) Saare elements ka font size aur family set karna */
+* {
+    font-size: 20px;
+    font-family: "Arial, sans-serif";
+}
+
+/* (b) h1 ka color darkblue aur center align karna */
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+/* (c) ID main-title ko bold aur underline karna */
+#main-title {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* (d) Class intro-paragraph ko italic aur line-height dena */
+.intro-paragraph {
+      font-family: "Edu AU VIC WA NT Guides", cursive;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* (e) .content-paragraph ke andar ke text ko uppercase (bade huroof) karna */
+.content-paragraph {
+    text-transform: uppercase;
+}
+
+/* (f) Har paragraph ke pehle letter ko bold karna (Standard CSS approach) */
+p::first-letter {
+    font-weight: bold;
+}
+
+/* (g) Nav link ka color forestgreen karna aur underline hatana */
+.nav-link {
+    color: forestgreen;
+    text-decoration: none;
+}
+
+/* (h) .color-box ke p tag par shadow lagana */
+.color-box p {
+    text-shadow: 2px 2px rgba(0, 0, 0, 0.3);
+}
